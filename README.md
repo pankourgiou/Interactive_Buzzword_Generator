@@ -1,0 +1,1 @@
+So I took the buzzword generator and changed it!! Now I put colours and sounds on it so this way the combinations are way too many!! copy-paste the code on your notepad and save it as .html then double click the file and interact with the Buzzword generator!
